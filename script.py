@@ -134,9 +134,9 @@ def content_token_cut(content, num_tokens, max_length):
     return content
 
 def main():
-    directory = r'C:\Users\niran\Downloads\Sem_III_CSE_2022Batch_QPs_compre'
-    if directory == '':
-      directory = input("Please input your path:")
+
+ 
+    directory = input("Please input your path:")
     rename_pdfs_in_directory(directory)
 
 if __name__ == "__main__":
